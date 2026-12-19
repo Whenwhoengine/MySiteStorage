@@ -32,7 +32,7 @@
   改了守門工作流程或判定腳本，要同步更新模擬與單元測試。
 
 ## 指令與環境
-- Node.js 26 線、npm 11.20.0（Node.js 26.13.0 內附）。鎖定檔只在 Linux 產生。
+- Node.js 26 線、npm 11.21.3（Node.js 26.15.1 內附）。鎖定檔只在 Linux 產生。
 - `.npmrc` 有 `save=false`：一般的 `npm install` 不會改寫 `package.json` 與鎖定檔。新增或升級套件一律明寫
   `npm install <套件>@<確切版本> --save`（開發用加 `--save-dev`），版本先查 npm registry 與官方公告，寫進 PR 說明。
 - 驗證順序（CI 相同）：`npm ci` → `npm run check:static` → `npm run lint` → `npm run typecheck` → `npm test`

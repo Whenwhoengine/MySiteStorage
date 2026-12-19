@@ -21,7 +21,7 @@ concurrency:
 env:
   NEXT_TELEMETRY_DISABLED: '1'
   # 與 mysite infra/versions.env 的 NODE_VERSION 相同
-  NODE_VERSION: '26.13.0'
+  NODE_VERSION: '26.15.1'
   # 沿用 mysite infra/versions.env 的 GITLEAKS_IMAGE_REF（docs/版本查核.md）
   GITLEAKS_IMAGE_REF: zricethezav/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
 
