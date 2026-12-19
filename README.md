@@ -92,7 +92,7 @@ mysite 儲存庫 `docs/` 內三份文件，衝突時依序為準：
 
 Next.js 16.4.5、React 19.3.1、Tailwind CSS 4.3.5、zod 4.6.7、TypeScript 5.9.3、ESLint 10.14.0、Playwright 1.63.0（與 mysite 相同）。
 Node.js：CI 與正式用 26 線（`.nvmrc`，與 mysite `NODE_VERSION` 同主版本）；`engines` 同時容許委託人電腦的 24 線（D11）。
-套件管理器 npm（`packageManager: npm@11.20.0`，Node.js 26.13.0 內附版本）；鎖定檔只在 Linux 產生。
+套件管理器 npm（`packageManager: npm@11.21.3`，Node.js 26.15.1 內附版本）；鎖定檔只在 Linux 產生。
 
 ## 分支規則
 
